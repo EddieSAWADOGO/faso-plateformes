@@ -47,14 +47,6 @@ function renderCards(filterCategory = "Tous", searchQuery = "") {
                 <img src="${previewUrl}" alt="Aperçu de ${service.name}" 
                      class="w-full h-full object-cover object-top transition-transform duration-500 group-hover:scale-105"
                      onerror="this.style.display='none'">
-                
-                <!-- Badge Catégorie superposé sur l'image -->
-                <div class="absolute top-3 left-3 flex items-center gap-2 bg-white/95 backdrop-blur-sm px-2.5 py-1.5 rounded shadow-sm border border-gray-100">
-                    <span class="text-green-700 flex items-center justify-center">
-                        <i class="${service.icon}"></i>
-                    </span>
-                    <span class="text-[10px] font-bold text-gray-700 uppercase tracking-wider">${service.category}</span>
-                </div>
             </div>
 
             <!-- Corps de la carte -->
@@ -62,6 +54,14 @@ function renderCards(filterCategory = "Tous", searchQuery = "") {
                 <h3 class="text-xl font-bold text-gray-900 mb-2 group-hover:text-red-700 transition-colors">${service.name}</h3>
                 <p class="text-gray-600 text-sm leading-relaxed mb-6 flex-grow">${service.desc}</p>
                 
+                <!-- Badge Catégorie -->
+                <div class="flex items-center gap-2 bg-gray-50 px-2.5 py-1.5 rounded border border-gray-200 mb-4 w-max">
+                    <span class="text-green-700 flex items-center justify-center">
+                        <i class="${service.icon}"></i>
+                    </span>
+                    <span class="text-[10px] font-bold text-gray-700 uppercase tracking-wider">${service.category}</span>
+                </div>
+
                 <!-- Bouton -->
                 <a href="${service.url}" target="_blank" rel="noopener noreferrer" 
                    class="block w-full text-center bg-green-700 text-white font-semibold py-2.5 px-4 rounded hover:bg-green-800 focus:ring-2 focus:ring-green-500 outline-none transition-colors mt-auto">
