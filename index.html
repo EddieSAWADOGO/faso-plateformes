@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Annuaire des Services Digitaux - Burkina Faso</title>
+    <link href="./output.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans antialiased flex flex-col min-h-screen">
+
+    <!-- Disclaimer : Utilisation d'un ton jaune pâle/ambre très discret -->
+    <div class="bg-amber-50 border-b border-amber-200 px-4 py-3 text-sm text-amber-900 text-center shadow-sm">
+        <p class="max-w-7xl mx-auto font-medium">
+            <i class="fa-solid fa-circle-info text-amber-600 mr-2"></i><strong>Note d'information :</strong> Ce site est un projet indépendant développé par Eddie Christian Sawadogo et n'a aucune valeur étatique. Il sert uniquement à répertorier les services digitalisés pour le grand public. Le portail officiel de l'État est <a href="https://servicepublic.gov.bf" target="_blank" class="underline font-bold text-amber-800 hover:text-amber-950">servicepublic.gov.bf</a>.
+        </p>
+    </div>
+
+    <!-- En-tête Principal -->
+    <header class="bg-white border-b border-gray-200 pt-10 pb-10 px-4 shadow-sm">
+        <div class="max-w-4xl mx-auto text-center">
+            <h1 class="text-3xl md:text-4xl font-extrabold text-gray-900 tracking-tight mb-3">
+                Annuaire des e-services du <span class="text-red-600">Burkina Faso</span>
+            </h1>
+            <p class="text-lg text-gray-600 mb-8">
+                Trouvez facilement le lien officiel vers la plateforme gouvernementale dont vous avez besoin.
+            </p>
+            
+            <!-- Barre de recherche : Focus vert -->
+            <div class="relative max-w-2xl mx-auto">
+                <span class="absolute inset-y-0 left-0 flex items-center pl-4 text-gray-400">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </span>
+                <input type="text" id="search-input" placeholder="Que recherchez-vous ? (ex: Impôts, Casier, Concours...)" 
+                    class="w-full pl-11 pr-4 py-3 rounded-md border-2 border-gray-300 focus:border-green-600 focus:ring-4 focus:ring-green-50 outline-none text-base bg-white transition-all">
+            </div>
+        </div>
+    </header>
+
+    <!-- Contenu Principal -->
+    <main class="flex-grow max-w-7xl mx-auto w-full px-4 py-8 sm:px-6 lg:px-8">
+        
+        <!-- Filtres -->
+        <div class="flex flex-wrap justify-center gap-2 mb-8 md:mb-10" id="filters-container">
+            <!-- Injectés par JS -->
+        </div>
+
+        <!-- Grille des cartes -->
+        <div id="services-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+            <!-- Injectées par JS -->
+        </div>
+
+        <!-- Message vide -->
+        <div id="no-results" class="hidden text-center py-16 text-gray-500 text-lg">
+            <i class="fa-solid fa-folder-open text-4xl mb-3 text-gray-300 block"></i>
+            Aucun service ne correspond à votre recherche.
+        </div>
+    </main>
+
+    <!-- Footer : Vert profond (green-900) avec une ligne d'accentuation Jaune (amber-400) -->
+    <footer class="bg-green-900 text-white mt-auto border-t-4 border-amber-400">
+        <div class="max-w-4xl mx-auto px-4 py-10 text-center">
+            <h2 class="text-xl font-bold mb-3">Besoin d'un site web ou d'automatisations ?</h2>
+            <p class="text-green-100 mb-6 text-sm opacity-90">
+                Je conçois des solutions digitales sur-mesure (sites web, applications, ERP) pour moderniser votre activité.
+            </p>
+            <!-- Bouton WhatsApp : Jaune avec texte foncé pour contraster avec le fond vert -->
+            <a href="https://wa.me/22667969761" target="_blank" rel="noopener noreferrer" 
+               class="inline-flex items-center justify-center px-6 py-2 border border-transparent text-sm font-bold rounded-md text-green-950 bg-amber-400 hover:bg-amber-300 transition-colors shadow-sm">
+                <i class="fa-brands fa-whatsapp text-lg mr-2"></i>
+                Contactez-moi sur WhatsApp
+            </a>
+            <div class="mt-8 text-xs text-green-200/50 uppercase tracking-wider">
+                &copy; 2026 Eddie Christian Sawadogo. Tous droits réservés.
+            </div>
+        </div>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
